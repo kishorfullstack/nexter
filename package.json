@@ -10,7 +10,7 @@
 		"css": "sass css/style.comp.css css/style.css --style compressed",
 		"build": "npm-run-all scss css-p css"
 	},
-	"author": "Vatsal",
+	"author": "Kishor",
 	"license": "ISC",
 	"devDependencies": {
 		"autoprefixer": "^10.3.5",
